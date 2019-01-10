@@ -1,4 +1,4 @@
-**Feel free to edit the graph below with [Mermaid syntax](https://mermaidjs.github.io/).** Use [Live Editor](https://mermaidjs.github.io/mermaid-live-editor/) or [Hackmd](https://hackmd.io) to preview the rendering of the graph. Every once in a while, the repo maintainer will render the SVG for this graph into the repo's readme.
+**Feel free to edit the graph below with [Mermaid syntax](https://mermaidjs.github.io/).** Use [Live Editor](https://mermaidjs.github.io/mermaid-live-editor/) or [Hackmd](https://hackmd.io/-9DNiZ0NQECnfAvQ4TMgGg?both) to preview the rendering of the graph. Every once in a while, the repo maintainer will render the SVG for this graph into the repo's readme.
 
 ```mermaid
 graph LR
