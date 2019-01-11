@@ -23,7 +23,9 @@ graph LR
         pull-drain-gently
         gently-build-flume-indexes
         lazy-indexes
+        holding-tank-log
         replicate-close-friends-first
+        gentle-flume-index-building
     end
 
     subgraph servers
@@ -66,7 +68,7 @@ graph LR
     %% STATUS DEFINITIONS %%
     %%%%%%%%%%%%%%%%%%%%%%%%
     %% To do:
-    class rooms,gossip-refactor,ssb-lists-in-production,flag-a-msg,blame-a-blob,byte-count-per-feed,storage-usage-stats,hop-2-usernames,publicWebHosting-config-in-apps,blob-management,block-blob,delete-feed-from-flume,delete-blobs-of-user,soft-edit-msg,soft-delete-msg,wiki-msg,pull-drain-gently,gently-build-flume-indexes,lazy-indexes,replicate-close-friends-first,account-milestones,offlog-online-authenticated-chat,docs-website-aggregation,cjdns-nodejs-bindings,multiserver-cjdns todo
+    class rooms,gossip-refactor,ssb-lists-in-production,flag-a-msg,blame-a-blob,byte-count-per-feed,storage-usage-stats,hop-2-usernames,publicWebHosting-config-in-apps,blob-management,block-blob,delete-feed-from-flume,delete-blobs-of-user,soft-edit-msg,soft-delete-msg,wiki-msg,pull-drain-gently,gently-build-flume-indexes,lazy-indexes,replicate-close-friends-first,account-milestones,offlog-online-authenticated-chat,docs-website-aggregation,cjdns-nodejs-bindings,multiserver-cjdns,holding-tank-log,gentle-flume-index-building todo
 
     %% Work in progress:
     class ssb-tunnel,rust-ssb,same-as,muxrpc-push-stream,private-groups,private-block-in-production,auditable-user-invites,ssb-binary-database,hyperswarm-usage,dht-invites-in-production,ssb-bluetooth wip
@@ -100,6 +102,8 @@ graph LR
     cjdns-nodejs-bindings --> multiserver-cjdns
     ssb-dht-invites --> dht-invites-in-production
     hyperswarm-usage --> dht-invites-in-production
+    holding-tank-log --> gentle-flume-index-building
+    pull-drain-gently --> gentle-flume-index-building
 
     %%%%%%%%%%%%
     %% Styles %%
